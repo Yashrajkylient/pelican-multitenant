@@ -1,0 +1,57 @@
+/* Cleaned Sidebar Styles */
+.main-sidebar {
+  background-color: #0e1133;
+  color: white;
+  height: 95vh;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  transition: width 0.3s ease;
+  margin-top: 14px;
+  margin-left: 14px;
+  position: fixed;
+  border-radius: 10px;
+}
+
+/* Optional scrollbar styling */
+.main-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.main-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+}
+
+/* Submenu vertical inline layout, hidden by default and shown on hover */
+li.has-submenu > ul {
+  display: none;
+  position: static;
+  background-color: #11153f;
+  margin-left: 1rem;
+  padding-left: 0.5rem;
+  box-shadow: none;
+  z-index: 1;
+}
+
+/* Show submenu on hover when sidebar is expanded */
+.main-sidebar.w-64 li.has-submenu:hover > ul {
+  display: block;
+}
+
+ul li ul li button {
+  width: 100%;
+  text-align: left;
+  color: white;
+  transition: background-color 0.2s ease;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+ul li ul li button:hover {
+  background-color: #272c48;
+}
+
+/* Icon spacing fix */
+button svg {
+  min-width: 20px;
+  min-height: 20px;
+}

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+firebase-service-account.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Safety net: proprietary layers should never be added to this sample repo
+controllers/
+service/
+repository/
+models/
+migrations/
+seeders/
+jobs/
+routes/**/*.routes.js
+routes/**/index.js
+!routes/validations/**
+email_templates/
+pdf_templates/
+views/
+uploads/
+certs/
+Dockerfile
+docker-compose*.yml
+.gitlab-ci.yml
+buildspec.yml
+sonar-project.properties
+.semgrepignore
+.sequelizerc
